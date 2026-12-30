@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guardian Multi Speciality Hospital, Warangal — Demo Preview</title>
+<meta name="description" content="Demo website preview for Guardian Multi Speciality Hospital, Mulugu X Road, Warangal. Departments and appointment enquiry.">
+<style>
+:root{--teal:#0e7490;--deep:#083344;--bg:#f4fafc;--ink:#16303c;--muted:#52707e;--red:#dc2626}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.demo-bar{background:#b91c1c;color:#fff;text-align:center;padding:8px 14px;font-size:13px;font-weight:600;position:sticky;top:0;z-index:50}
+.emergency{background:var(--red);color:#fff;text-align:center;padding:10px;font-weight:800;font-size:16px}
+.emergency a{color:#fff}
+header{background:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 2px 14px rgba(8,51,68,.08)}
+.logo{font-size:24px;font-weight:800;color:var(--deep)}.logo span{color:var(--teal)}
+.logo small{display:block;font-size:12px;color:var(--muted);font-weight:600;letter-spacing:1px}
+nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-size:15px;font-weight:600}
+nav a:hover{color:var(--teal)}
+.hero{background:linear-gradient(135deg,#083344 0%,#0e7490 60%,#22d3ee 135%);color:#fff;padding:84px 5% 74px;text-align:center}
+.hero h1{font-size:clamp(34px,5.5vw,58px);line-height:1.15;margin-bottom:16px}
+.hero h1 em{color:#a5f3fc;font-style:normal}
+.hero p{max-width:660px;margin:0 auto 30px;color:#cffafe;font-size:18px}
+.btn{display:inline-block;padding:14px 30px;border-radius:50px;font-weight:700;text-decoration:none;font-size:16px;margin:4px;transition:.2s}
+.btn-white{background:#fff;color:var(--deep)}.btn-white:hover{background:#ecfeff}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#b91c1c}
+.stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:44px}
+.stats div{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:18px 26px;min-width:160px}
+.stats b{font-size:26px;display:block}.stats span{font-size:13px;color:#cffafe}
+section{padding:68px 5%;max-width:1180px;margin:0 auto}
+h2{font-size:clamp(28px,4vw,40px);text-align:center;margin-bottom:8px;color:var(--deep)}
+.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 42px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border-radius:18px;padding:28px 24px;box-shadow:0 8px 26px rgba(8,51,68,.08);border-top:5px solid var(--teal)}
+.card .ic{font-size:38px}.card h3{font-size:20px;margin:10px 0 6px;color:var(--deep)}.card p{color:var(--muted);font-size:15px}
+.tag{display:inline-block;background:#fef3c7;color:#92400e;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}nav{display:none}}
+form{background:#fff;border-radius:18px;padding:30px;box-shadow:0 8px 26px rgba(8,51,68,.10)}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 5px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #cfe3ea;border-radius:10px;font-size:15px;font-family:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+.submit{width:100%;margin-top:20px;background:var(--teal);color:#fff;border:none;padding:15px;border-radius:50px;font-size:16px;font-weight:700;cursor:pointer}
+.submit:hover{background:#155e75}
+#draft{display:none;margin-top:16px;background:#f0fdf4;border:1.5px solid #86efac;border-radius:12px;padding:16px;font-size:14px;white-space:pre-wrap}
+.contact-box{background:var(--deep);color:#fff;border-radius:18px;padding:32px}
+.contact-box h3{color:#67e8f9;margin-bottom:14px;font-size:22px}
+.contact-box p{margin:9px 0;color:#cffafe}.contact-box a{color:#fff;font-weight:700}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;text-align:center}
+.why div{background:#fff;border-radius:16px;padding:28px 16px;box-shadow:0 6px 20px rgba(8,51,68,.07)}
+.why .ic{font-size:36px}.why h4{margin:8px 0 4px;color:var(--deep)}.why p{color:var(--muted);font-size:14px}
+footer{background:#04202e;color:#8fb6c4;text-align:center;padding:34px 5%;font-size:14px}
+footer b{color:#fff}
+.sticky-call{position:fixed;bottom:0;left:0;right:0;display:none;z-index:40}
+.sticky-call a{flex:1;text-align:center;padding:16px;font-weight:800;text-decoration:none;color:#fff}
+@media(max-width:700px){.sticky-call{display:flex}body{padding-bottom:56px}}
+</style>
+</head>
+<body>
+<div class="demo-bar">DEMO PREVIEW — made by Saketh to show how Guardian Hospital Warangal's website could look. Not the official website.</div>
+<div class="emergency">🚨 Emergency? Call <a href="tel:+918008802292">+91 80088 02292</a></div>
+<header>
+  <div class="logo">GUARDIAN <span>HOSPITAL</span><small>MULTI SPECIALITY · WARANGAL</small></div>
+  <nav><a href="#departments">Departments</a><a href="#why">Why Guardian</a><a href="#appointment">Appointment</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Trusted Multi-Speciality Care<br>in <em>Warangal</em></h1>
+  <p>Guardian Multi Speciality Hospital, Mulugu X Road — experienced doctors, modern facilities and compassionate care for your family.</p>
+  <a class="btn btn-white" href="#appointment">Book Appointment</a>
+  <a class="btn btn-red" href="tel:+918008802292">📞 Emergency Call</a>
+  <div class="stats">
+    <div><b>100</b><span>Bed hospital*</span></div>
+    <div><b>24×7</b><span>Emergency care</span></div>
+    <div><b>Mulugu X Rd</b><span>Easy to reach</span></div>
+  </div>
+</div>
+
+<section id="departments">
+  <h2>Our Departments</h2>
+  <p class="sub">Sample departments shown for demo — the final website will list the hospital's actual departments, doctors and timings.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Sample</span><div class="ic">🩺</div><h3>General Medicine</h3><p>Diagnosis and treatment for fever, diabetes, BP and everyday health concerns.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="ic">🦴</div><h3>Orthopaedics</h3><p>Bone, joint and fracture care with surgical support.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="ic">🤰</div><h3>Obstetrics &amp; Gynaecology</h3><p>Pregnancy care, deliveries and women's health services.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="ic">👶</div><h3>Paediatrics</h3><p>Child health, vaccination and newborn care.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="ic">❤️</div><h3>Cardiology</h3><p>Heart check-ups, ECG and cardiac care guidance.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="ic">🔬</div><h3>Diagnostics</h3><p>Laboratory tests and imaging under one roof.</p></div>
+  </div>
+</section>
+
+<section id="why" style="padding-top:6px">
+  <h2>Why Patients Choose Guardian</h2>
+  <p class="sub">Care that Warangal families can reach quickly and trust.</p>
+  <div class="why">
+    <div><div class="ic">🚑</div><h4>24×7 Emergency</h4><p>Round-the-clock emergency response</p></div>
+    <div><div class="ic">👨‍⚕️</div><h4>Experienced Doctors</h4><p>Specialists across departments</p></div>
+    <div><div class="ic">🛡️</div><h4>Insurance Support</h4><p>Empanelment &amp; cashless guidance*</p></div>
+    <div><div class="ic">📍</div><h4>Prime Location</h4><p>Opposite L.B. College, Mulugu X Road</p></div>
+  </div>
+</section>
+
+<section id="appointment">
+  <h2>Appointment Enquiry</h2>
+  <p class="sub">Send an enquiry and the hospital team will confirm your slot. For emergencies, please call directly.</p>
+  <div class="split">
+    <form id="enquiry">
+      <label>Patient name</label><input id="name" required placeholder="Full name">
+      <label>Phone number</label><input id="phone" required placeholder="10-digit mobile">
+      <label>Department</label>
+      <select id="dept"><option>General Medicine</option><option>Orthopaedics</option><option>Obstetrics &amp; Gynaecology</option><option>Paediatrics</option><option>Cardiology</option><option>Other / Not sure</option></select>
+      <label>Preferred date</label><input id="date" type="date" required>
+      <label>Health concern (brief)</label><textarea id="concern" rows="3" placeholder="e.g. Knee pain since 2 weeks"></textarea>
+      <button class="submit" type="submit">Prepare Appointment Request</button>
+      <div id="draft"></div>
+    </form>
+    <div class="contact-box" id="contact">
+      <h3>Reach Us</h3>
+      <p>📍 House No. 15-1-237, Opposite L.B. College,<br>Mulugu X Road, Vidya Nagar,<br>Warangal, Telangana 506007</p>
+      <p>📞 <a href="tel:+918008802292">+91 80088 02292</a></p>
+      <p>✉️ <a href="mailto:guardianhospitals@gmail.com">guardianhospitals@gmail.com</a></p>
+      <p style="margin-top:18px"><a class="btn btn-white" href="https://www.google.com/maps/search/Guardian+Multi+Speciality+Hospital+Mulugu+X+Road+Warangal" target="_blank" rel="noopener">🧭 Get Directions</a></p>
+    </div>
+  </div>
+</section>
+
+<footer><b>Guardian Multi Speciality Hospital</b> · Mulugu X Road, Warangal<br>*Sample details for demo preview by Saketh — final site will carry verified departments, doctors, timings and empanelments.</footer>
+<div class="sticky-call"><a href="tel:+918008802292" style="background:#dc2626">🚨 Emergency Call</a><a href="#appointment" style="background:#0e7490">Appointment</a></div>
+
+<script>
+document.getElementById('enquiry').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=function(id){return document.getElementById(id).value.trim()};
+  var msg="Namaste, I want to book an appointment at Guardian Hospital, Warangal.\nPatient: "+v('name')+"\nPhone: "+v('phone')+"\nDepartment: "+v('dept')+"\nPreferred date: "+v('date')+"\nConcern: "+v('concern');
+  var d=document.getElementById('draft');
+  d.style.display='block';
+  d.textContent="Your appointment request is ready:\n\n"+msg+"\n\n(Demo: on the live website this reaches the hospital directly.)";
+});
+</script>
+</body>
+</html>
