@@ -52,6 +52,20 @@ footer b{color:#fff}
 .sticky-call{position:fixed;bottom:0;left:0;right:0;display:none;z-index:40}
 .sticky-call a{flex:1;text-align:center;padding:16px;font-weight:800;text-decoration:none;color:#fff}
 @media(max-width:700px){.sticky-call{display:flex}body{padding-bottom:56px}}
+
+.hero{background-size:cover;background-position:center;position:relative}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px)}
+.card img.photo{width:100%;height:210px;object-fit:cover;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.gallery img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .4s ease}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+@keyframes fadeUp{from{transform:translateY(14px)}to{transform:none}}
+.hero>*{animation:fadeUp .8s ease both}
+
+.hero{background-image:linear-gradient(rgba(8,20,38,.62),rgba(8,20,38,.55)),url('img/hero.jpg');padding:130px 5% 115px}
 </style>
 </head>
 <body>
@@ -73,9 +87,9 @@ footer b{color:#fff}
   <h2>Rooms &amp; Suites</h2>
   <p class="sub">Sample room categories shown for demo — actual rooms, photos and tariffs will be added with the hotel's real details.</p>
   <div class="grid">
-    <div class="card"><div class="art art1">🛏️</div><div class="body"><span class="tag">Sample</span><h3>Executive Room</h3><p>Spacious air-conditioned room with work desk, LED TV and attached bath — ideal for business travellers.</p><div class="price">Tariff: <span>Enquire</span></div></div></div>
-    <div class="card"><div class="art art2">👑</div><div class="body"><span class="tag">Sample</span><h3>Premium Suite</h3><p>Extra living space, premium furnishings and city view for guests who want a little more comfort.</p><div class="price">Tariff: <span>Enquire</span></div></div></div>
-    <div class="card"><div class="art art3">👨‍👩‍👧</div><div class="body"><span class="tag">Sample</span><h3>Family Room</h3><p>Roomy stay for families visiting Warangal–Hanamkonda, with extra bedding on request.</p><div class="price">Tariff: <span>Enquire</span></div></div></div>
+    <div class="card"><img class="photo" src="img/room1.jpg" alt="Executive room sample photo"><div class="body"><span class="tag">Sample</span><h3>Executive Room</h3><p>Spacious air-conditioned room with work desk, LED TV and attached bath — ideal for business travellers.</p><div class="price">Tariff: <span>Enquire</span></div></div></div>
+    <div class="card"><img class="photo" src="img/room2.jpg" alt="Premium suite sample photo"><div class="body"><span class="tag">Sample</span><h3>Premium Suite</h3><p>Extra living space, premium furnishings and city view for guests who want a little more comfort.</p><div class="price">Tariff: <span>Enquire</span></div></div></div>
+    <div class="card"><img class="photo" src="img/room3.jpg" alt="Family room sample photo"><div class="body"><span class="tag">Sample</span><h3>Family Room</h3><p>Roomy stay for families visiting Warangal–Hanamkonda, with extra bedding on request.</p><div class="price">Tariff: <span>Enquire</span></div></div></div>
   </div>
 </section>
 
@@ -98,6 +112,16 @@ footer b{color:#fff}
   <div style="text-align:center"><a class="btn btn-gold" href="#book">Enquire for Your Event</a></div>
 </section>
 
+
+<section style="padding-top:6px">
+  <h2>Experience Suprabha</h2>
+  <p class="sub">Sample photos for demo — replaced with the hotel's real photography in the final website.</p>
+  <div class="gallery">
+    <figure><img src="img/dining.jpg" alt="Restaurant sample photo"><figcaption>Restaurant &amp; Dining</figcaption></figure>
+    <figure><img src="img/pool.jpg" alt="Hotel ambience sample photo"><figcaption>Relaxing Ambience</figcaption></figure>
+    <figure><img src="img/room1.jpg" alt="Room sample photo"><figcaption>Comfortable Rooms</figcaption></figure>
+  </div>
+</section>
 <section id="book">
   <h2>Booking Enquiry</h2>
   <p class="sub">Fill this in and send — no advance needed to enquire.</p>
@@ -124,7 +148,7 @@ footer b{color:#fff}
   </div>
 </section>
 
-<footer><b>Suprabha Hotel</b> · Nakkalagutta, Hanamkonda<br>Demo preview website by Saketh — final site will carry the hotel's real photos, rooms and tariffs.</footer>
+<footer><b>Suprabha Hotel</b> · Nakkalagutta, Hanamkonda<br>Demo preview website by Saketh — sample stock photos shown for demo; final site will carry the hotel's real photos, rooms and tariffs.</footer>
 <div class="sticky-call"><a href="tel:+917702783333" style="background:#14532d">📞 Call Hotel</a><a href="#book" style="background:#c9a24b;color:#0d1b2e">Book Enquiry</a></div>
 
 <script>

@@ -63,6 +63,20 @@ footer b{color:#fff}
 .sticky-call{position:fixed;bottom:0;left:0;right:0;display:none;z-index:40}
 .sticky-call a{flex:1;text-align:center;padding:16px;font-weight:800;text-decoration:none;color:#fff}
 @media(max-width:700px){.sticky-call{display:flex}body{padding-bottom:56px}}
+
+.hero{background-size:cover;background-position:center;position:relative}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px)}
+.card img.photo{width:100%;height:210px;object-fit:cover;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.gallery img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .4s ease}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+@keyframes fadeUp{from{transform:translateY(14px)}to{transform:none}}
+.hero>*{animation:fadeUp .8s ease both}
+
+.hero{background-image:linear-gradient(rgba(5,8,12,.66),rgba(5,8,12,.58)),url('img/hero.jpg');padding:130px 5% 110px}
 </style>
 </head>
 <body>
@@ -87,7 +101,7 @@ footer b{color:#fff}
 
 <section id="inventory">
   <h2>Available Cars</h2>
-  <p class="sub">Sample listings shown for demo — the live website will carry PS Cars' real inventory with photos, prices and kilometres driven. Try the filters:</p>
+  <p class="sub">Sample cars shown for demo — the live website will carry PS Cars' real inventory with actual photos, prices and kilometres driven. Try the filters:</p>
   <div class="filters">
     <button class="active" data-f="all">All Cars</button>
     <button data-f="hatchback">Hatchback</button>
@@ -95,12 +109,12 @@ footer b{color:#fff}
     <button data-f="suv">SUV</button>
   </div>
   <div class="grid" id="cars">
-    <div class="card" data-cat="hatchback"><div class="art a1">🚗</div><div class="body"><span class="tag">Sample listing</span><h3>Maruti Swift</h3><div class="specs">Petrol · Manual · Hatchback</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
-    <div class="card" data-cat="suv"><div class="art a2">🚙</div><div class="body"><span class="tag">Sample listing</span><h3>Hyundai Creta</h3><div class="specs">Diesel · Automatic · SUV</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
-    <div class="card" data-cat="sedan"><div class="art a3">🚘</div><div class="body"><span class="tag">Sample listing</span><h3>Honda City</h3><div class="specs">Petrol · Automatic · Sedan</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
-    <div class="card" data-cat="suv"><div class="art a4">🛻</div><div class="body"><span class="tag">Sample listing</span><h3>Mahindra Scorpio</h3><div class="specs">Diesel · Manual · SUV</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
-    <div class="card" data-cat="hatchback"><div class="art a5">🚗</div><div class="body"><span class="tag">Sample listing</span><h3>Hyundai i20</h3><div class="specs">Petrol · Manual · Hatchback</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
-    <div class="card" data-cat="sedan"><div class="art a6">🚘</div><div class="body"><span class="tag">Sample listing</span><h3>Maruti Dzire</h3><div class="specs">Petrol + CNG · Manual · Sedan</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
+    <div class="card" data-cat="hatchback"><img class="photo" src="img/car1.jpg" alt="Sporty Hatchback sample photo"><div class="body"><span class="tag">Sample listing</span><h3>Sporty Hatchback</h3><div class="specs">Petrol · Manual · Hatchback</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
+    <div class="card" data-cat="suv"><img class="photo" src="img/car2.jpg" alt="Premium SUV sample photo"><div class="body"><span class="tag">Sample listing</span><h3>Premium SUV</h3><div class="specs">Diesel · Automatic · SUV</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
+    <div class="card" data-cat="sedan"><img class="photo" src="img/car3.jpg" alt="Premium Sedan sample photo"><div class="body"><span class="tag">Sample listing</span><h3>Premium Sedan</h3><div class="specs">Petrol · Automatic · Sedan</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
+    <div class="card" data-cat="suv"><img class="photo" src="img/car4.jpg" alt="Powerful 4×4 SUV sample photo"><div class="body"><span class="tag">Sample listing</span><h3>Powerful 4×4 SUV</h3><div class="specs">Diesel · Automatic · SUV</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
+    <div class="card" data-cat="hatchback"><img class="photo" src="img/car5.jpg" alt="Stylish Hatchback sample photo"><div class="body"><span class="tag">Sample listing</span><h3>Stylish Hatchback</h3><div class="specs">Petrol · Manual · Hatchback</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
+    <div class="card" data-cat="sedan"><img class="photo" src="img/car6.jpg" alt="Executive Sedan sample photo"><div class="body"><span class="tag">Sample listing</span><h3>Executive Sedan</h3><div class="specs">Petrol · Automatic · Sedan</div><div class="price">Price: Enquire</div><a class="enquire" href="#sell">Enquire This Car</a></div></div>
   </div>
 </section>
 
@@ -138,7 +152,7 @@ footer b{color:#fff}
   </div>
 </section>
 
-<footer><b>PS Cars</b> · Subedari, Hanamkonda<br>Demo preview website by Saketh — final site will carry real inventory, photos and prices.</footer>
+<footer><b>PS Cars</b> · Subedari, Hanamkonda<br>Demo preview website by Saketh — sample stock photos shown for demo; final site will carry real inventory, photos and prices.</footer>
 <div class="sticky-call"><a href="tel:+918897361521" style="background:#14532d">📞 Call PS Cars</a><a href="#inventory" style="background:#e11d48">Browse Cars</a></div>
 
 <script>

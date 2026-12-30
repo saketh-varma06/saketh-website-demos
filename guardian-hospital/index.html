@@ -54,6 +54,20 @@ footer b{color:#fff}
 .sticky-call{position:fixed;bottom:0;left:0;right:0;display:none;z-index:40}
 .sticky-call a{flex:1;text-align:center;padding:16px;font-weight:800;text-decoration:none;color:#fff}
 @media(max-width:700px){.sticky-call{display:flex}body{padding-bottom:56px}}
+
+.hero{background-size:cover;background-position:center;position:relative}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px)}
+.card img.photo{width:100%;height:210px;object-fit:cover;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.gallery img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .4s ease}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+@keyframes fadeUp{from{transform:translateY(14px)}to{transform:none}}
+.hero>*{animation:fadeUp .8s ease both}
+
+.hero{background-image:linear-gradient(rgba(4,38,52,.72),rgba(6,78,99,.62)),url('img/hero.jpg');padding:120px 5% 105px}
 </style>
 </head>
 <body>
@@ -100,6 +114,16 @@ footer b{color:#fff}
   </div>
 </section>
 
+
+<section style="padding-top:6px">
+  <h2>Care at Guardian</h2>
+  <p class="sub">Sample photos for demo — replaced with the hospital's real photos, doctors and facilities in the final website.</p>
+  <div class="gallery">
+    <figure><img src="img/care1.jpg" alt="Doctor with patient sample photo"><figcaption>Compassionate In-Patient Care</figcaption></figure>
+    <figure><img src="img/care2.jpg" alt="Doctor consultation sample photo"><figcaption>Doctor Consultations</figcaption></figure>
+    <figure><img src="img/emergency.jpg" alt="Emergency care sample photo"><figcaption>24×7 Emergency</figcaption></figure>
+  </div>
+</section>
 <section id="appointment">
   <h2>Appointment Enquiry</h2>
   <p class="sub">Send an enquiry and the hospital team will confirm your slot. For emergencies, please call directly.</p>
@@ -124,7 +148,7 @@ footer b{color:#fff}
   </div>
 </section>
 
-<footer><b>Guardian Multi Speciality Hospital</b> · Mulugu X Road, Warangal<br>*Sample details for demo preview by Saketh — final site will carry verified departments, doctors, timings and empanelments.</footer>
+<footer><b>Guardian Multi Speciality Hospital</b> · Mulugu X Road, Warangal<br>*Sample details and stock photos for demo preview by Saketh — final site will carry verified departments, doctors, timings and empanelments.</footer>
 <div class="sticky-call"><a href="tel:+918008802292" style="background:#dc2626">🚨 Emergency Call</a><a href="#appointment" style="background:#0e7490">Appointment</a></div>
 
 <script>
